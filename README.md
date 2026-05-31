@@ -26,7 +26,7 @@ Following the statistical analysis, the active workforce was categorized into th
 > **🚀 Business Impact:** Pinpointing the exact 8.3% of underperforming agents allows corporate leadership to deploy hyper-targeted training programs or execute strategic restructuring. This directly optimizes the department's ROI by cutting down wasted resource expenditure and boosting team capacity.
 
 ## 📂 Repository Structure
-* `telecom_analysis.ipynb`: Complete Jupyter Notebook containing the end-to-end ETL process, EDA, and statistical modeling.
+* `call_center_efficiency.ipynb`: Complete Jupyter Notebook containing the end-to-end ETL process, EDA, and statistical modeling.
 * `datasets/`: Anonymized historical call logs used for the analysis.
 
 
